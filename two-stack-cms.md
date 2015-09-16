@@ -63,7 +63,8 @@ to cater the needs of the site.
 
 This is similar to the AEM approach, although AEM allows content preview on the author
 servers. Authors are able to see exactly how the page will look on the published site
-and reviewers may annotate as part of a review/approval workflow.
+and reviewers may annotate as part of a review/approval workflow.  This is accomplished
+by using the same custom rendition logic on both the author and publish instances.
 * CDS Preview = AEM author preview mode (view content in "published like" state)
 * CDS Live = Publish instance
 
